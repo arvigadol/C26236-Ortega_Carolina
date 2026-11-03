@@ -13,8 +13,10 @@ html {
 }
 
 body {
-  font-family: "Archivo Black", sans-serif;
-
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;  
+  font-family: "Archivo Black", sans-serif;  
   background: repeating-linear-gradient(
     rgb(255, 214, 161),
     white,
@@ -74,6 +76,7 @@ main {
   display: flex;
   flex-direction: column;
   margin: 2em;
+  flex-grow: 1;
 }
 
 p {
