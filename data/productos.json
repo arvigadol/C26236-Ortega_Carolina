@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Polenta Dia",
+    "descripcion": "Polenta",
+    "precio": 500,
+    "src": "imagenes/carrito/articulos/Polenta Dia.jpg",
+    "alt": "Imagen de Polenta Dia"
+  },
+  {
+    "id": 2,
+    "nombre": "Arroz Cañuelas",
+    "descripcion": "arroz",
+    "precio": 1000,
+    "src": "imagenes/carrito/articulos/Arroz Cañuelas.jpg",
+    "alt": "Imagen de Arroz Cañuelas"
+  },
+  {
+    "id": 3,
+    "nombre": "Bizcochitos Salados",
+    "descripcion": "galletitas",
+    "precio": 550,
+    "src": "imagenes/carrito/articulos/Bizcochitos Don Satur salados.jpg",
+    "alt": "Imagen de Bizcochitos Don Satur salados"
+  },
+  {
+    "id": 4,
+    "nombre": "Bizcochitos Dulces 9 de oro",
+    "descripcion": "galletitas",
+    "precio": 700,
+    "src": "imagenes/carrito/articulos/Bizcochitos 9 de oro dulces.jpg",
+    "alt": "Imagen de Bizcochitos Dulces marca 9 de oro"
+  },
+  {
+    "id": 5,
+    "nombre": "Fideos Arcor",
+    "descripcion": "fideos",
+    "precio": 950,
+    "src": "imagenes/carrito/articulos/Fideos Arcor.jpg",
+    "alt": "Imagen de Fideos Arcor"
+  },
+  {
+    "id": 6,
+    "nombre": "Pan Lactal Integral",
+    "descripcion": "pan",
+    "precio": 3500,
+    "src": "imagenes/carrito/articulos/Pan Lactal.jpg",
+    "alt": "Imagen de Pan Lactal Integral"
+  },
+  {
+    "id": 7,
+    "nombre": "Polenta Molinos Ala",
+    "descripcion": "polenta",
+    "precio": 600,
+    "src": "imagenes/carrito/articulos/Polenta Molinos Ala.jpg",
+    "alt": "Imagen de Polenta Molinos Ala"
+  }
+]

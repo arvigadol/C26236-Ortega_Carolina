@@ -43,19 +43,28 @@ all.min.css"
       <nav>
         <ul class="nav-header">
           <li><a href="./productos.html">Productos</a></li>
-          <li><a href="./carrito.html"><img
-                    src="../imagenes/iconos/carrito.png"
-                    alt="icono de instagram"
-                    class="icono"
-                  /> Carrito</a></li>
+          <li>
+            <a href="./carrito.html"
+              ><img
+                src="../imagenes/iconos/carrito.png"
+                alt="icono de instagram"
+                class="icono" /><span id="contador-carrito"></span
+            > Carrito</a>
+          </li>
           <li><a href="./contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main class="main-carrito">
+      <!-- //Contenedor condicional a que haya productos agregados -->
+      <div id="acciones-carrito" class="articulos_carrito"></div>
+      <!-- //Contenedor productos agregados -->
+      <div id="contenedor-carrito" class="articulos_carrito"></div>
+    </main>
     <footer>
       <i class="fa-regular fa-copyright"></i> Copyright 2026 - Todos los
       derechos reservados
     </footer>
+    <script src=".././js/main.js" type="module"></script>
   </body>
 </html>
