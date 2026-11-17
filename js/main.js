@@ -1,4 +1,4 @@
-import {} from "./funcionesCarritos.js";
+import {} from "./funcionesCarrito.js";
 import { actualizarContador } from "./ui.js";
 import { obtenerCarrito } from "./storage.js";
 import { renderizar_productos } from "./productos.js";

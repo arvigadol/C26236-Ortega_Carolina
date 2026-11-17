@@ -1,5 +1,5 @@
 import { obtenerCarrito } from "./storage.js";
-import { vaciarCarrito, eliminarProducto } from "./funcionesCarritos.js";
+import { vaciarCarrito, eliminarProducto } from "./funcionesCarrito.js";
 import { actualizarContador, mostrarMensaje } from "./ui.js";
 
 export const renderizar_carrito = () => {
@@ -15,9 +15,9 @@ export const renderizar_carrito = () => {
     carrito_vacio.id = "h2-vacio";
     carrito_vacio.textContent =
       "¡Carrito vacío! Agregá lo que quieras desde la sección Productos";
-      contenedor_carrito.append(carrito_vacio);
+    contenedor_carrito.append(carrito_vacio);
   } else {
-    carrito.forEach((producto) => {
+    carrito.forEach((producto, index) => {
       let tarjeta = document.createElement("article");
 
       let titulo_tarjeta = document.createElement("h2");
@@ -40,12 +40,23 @@ export const renderizar_carrito = () => {
       descripcion_tarjeta.textContent = producto.descripcion;
       descripcion_tarjeta.setAttribute("hidden", "");
 
+      boton_descripcion.addEventListener("click", () => {
+        if (descripcion_tarjeta.getAttribute("hidden") === null) {
+          descripcion_tarjeta.setAttribute("hidden", "");
+          console.log("Ya no la ves");
+        } else {
+          descripcion_tarjeta.removeAttribute("hidden");
+          console.log("Viste una descripción");
+        }
+      });
+
       let boton_eliminar = document.createElement("button");
       boton_eliminar.className = "btn-eliminar";
       boton_eliminar.textContent = "Eliminar";
       boton_eliminar.addEventListener("click", () => {
-        eliminarProducto();
+        eliminarProducto(producto.id);
         tarjeta.remove();
+        renderizar_carrito();
       });
 
       contenedor_carrito.appendChild(tarjeta);
@@ -54,6 +65,7 @@ export const renderizar_carrito = () => {
       tarjeta.appendChild(precio_tarjeta);
       tarjeta.appendChild(boton_eliminar);
       tarjeta.appendChild(boton_descripcion);
+      tarjeta.appendChild(descripcion_tarjeta);
     });
   }
 };
