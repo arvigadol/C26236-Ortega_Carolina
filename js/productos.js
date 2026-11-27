@@ -1,70 +1,64 @@
 import { agregarAlCarrito } from "./funcionesCarrito.js";
+import { mostrarMensaje } from "./ui.js";
 
-let url = "../data/productos.json";
+const url = "../data/productos.json";
 
+//Muestra las tarjetas de producto contenidos en productos.json
 export const renderizar_productos = () => {
   fetch(url)
-    //acá no hay llaves porque es una sola linea, sino tengo que poner llaves y return, para que el otro then reciba algo
     .then((response) => response.json())
     .then((productos) =>
-      productos
-        .forEach(
-          ({ id, nombre, descripcion, precio, src, alt }, index, array) => {
-            let contenedor_productos = document.getElementById(
-              "contenedor-productos",
+      productos.forEach(
+        ({ id, nombre, descripcion, precio, src, alt }, index, array) => {
+          const contenedor_productos = document.getElementById(
+            "contenedor-productos",
+          );
+
+          const tarjeta = document.createElement("article");
+          tarjeta.className = "articulos-catalogo";
+
+          const titulo_tarjeta = document.createElement("h2");
+          titulo_tarjeta.textContent = nombre;
+
+          const imagen_tarjeta = document.createElement("img");
+          imagen_tarjeta.className = "foto_articulo";
+          imagen_tarjeta.setAttribute("src", `../${src}`);
+          imagen_tarjeta.setAttribute("alt", alt);
+
+          const precio_tarjeta = document.createElement("p");
+          precio_tarjeta.textContent = "Precio: " + precio;
+
+          const boton_tarjeta = document.createElement("button");
+          boton_tarjeta.textContent = "Agregar al carrito";
+          boton_tarjeta.className = "btn";
+          boton_tarjeta.setAttribute("type", "submit");
+          boton_tarjeta.addEventListener("click", () => {
+            const producto = array[index];
+            agregarAlCarrito(producto);
+            mostrarMensaje(
+              "¡Gracias!",
+              "Agregaste un producto al carrito",
+              "success",
             );
+          });
 
-            let tarjeta = document.createElement("article");
+          const boton_descripcion = document.createElement("button");
+          boton_descripcion.className = "btn-desc";
+          boton_descripcion.textContent = "Ver descripción";
 
-            let titulo_tarjeta = document.createElement("h2");
-            titulo_tarjeta.textContent = nombre;
+          boton_descripcion.addEventListener("click", () => {
+            mostrarMensaje(nombre, descripcion, "info");
+          });
 
-            let imagen_tarjeta = document.createElement("img");
-            imagen_tarjeta.className = "foto_articulo";
-            imagen_tarjeta.setAttribute("src", `../${src}`);
-            imagen_tarjeta.setAttribute("alt", alt);
+          tarjeta.appendChild(titulo_tarjeta);
+          tarjeta.appendChild(imagen_tarjeta);
+          tarjeta.appendChild(precio_tarjeta);
+          tarjeta.appendChild(boton_tarjeta);
+          tarjeta.appendChild(boton_descripcion);
 
-            let precio_tarjeta = document.createElement("p");
-            precio_tarjeta.textContent = "Precio: " + precio;
-
-            let boton_tarjeta = document.createElement("button");
-            boton_tarjeta.textContent = "Agregar al carrito";
-            boton_tarjeta.className = "btn";
-            boton_tarjeta.setAttribute("type", "submit");
-            boton_tarjeta.addEventListener("click", () => {
-              const producto = array[index];
-              agregarAlCarrito(producto);
-            });
-
-            let boton_descripcion = document.createElement("button");
-            boton_descripcion.className = "btn-desc";
-            boton_descripcion.textContent = "Ver descripción";
-
-            let descripcion_tarjeta = document.createElement("p");
-            descripcion_tarjeta.className = "p-descripcion";
-            descripcion_tarjeta.textContent = descripcion;
-            descripcion_tarjeta.setAttribute("hidden", "");
-
-            boton_descripcion.addEventListener("click", () => {
-              if (descripcion_tarjeta.getAttribute("hidden") === null) {
-                descripcion_tarjeta.setAttribute("hidden", "");
-                console.log("Ya no la ves");
-              } else {
-                descripcion_tarjeta.removeAttribute("hidden");
-                console.log("Viste una descripción");
-              }
-            });
-
-            tarjeta.appendChild(titulo_tarjeta);
-            tarjeta.appendChild(imagen_tarjeta);
-            tarjeta.appendChild(precio_tarjeta);
-            tarjeta.appendChild(boton_tarjeta);
-            tarjeta.appendChild(boton_descripcion);
-            tarjeta.appendChild(descripcion_tarjeta);
-
-            contenedor_productos.appendChild(tarjeta);
-          },
-        )
-        .catch((error) => console.log(error)),
-    );
+          contenedor_productos.appendChild(tarjeta);
+        },
+      ),
+    )
+    .catch((error) => console.log(error));
 };

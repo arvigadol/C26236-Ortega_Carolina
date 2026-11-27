@@ -11,22 +11,17 @@ export const agregarAlCarrito = (producto) => {
 
   guardarCarrito(carrito);
   actualizarContador(carrito);
-  mostrarMensaje("Producto agregado al carrito");
 };
 
-//slice no sirve porque no modifica el array en localstorage. Splice tampoco porque se modifica el indice y borra cualquier cosa
-export const eliminarProducto = (id) => {
+export const eliminarProducto = (index) => {
   let carrito = obtenerCarrito();
-  carrito = carrito.filter((producto) => Number(producto.id) !== Number(id))
+  carrito.splice(index, 1);
 
   guardarCarrito(carrito);
   actualizarContador(carrito);
-  mostrarMensaje("Producto eliminado");
-  location.reload();
 };
 
 export const vaciarCarrito = () => {
   vaciarCarritoStorage();
   actualizarContador([]);
-  mostrarMensaje("Vaciaste el carrito");
 };

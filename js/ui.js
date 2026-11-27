@@ -6,6 +6,10 @@ export const actualizarContador = (carrito) => {
   return contador;
 };
 
-export const mostrarMensaje = (texto) => {
-  alert(texto);
+export const mostrarMensaje = (titulo, texto, icono) => {
+  Swal.fire({
+  title: titulo,
+  text: texto,
+  icon: icono
+});
 };

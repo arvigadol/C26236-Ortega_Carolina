@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mi entrenadora y nutricionista me prohibieron los hidratos. Vendo los tesoros de mi alacena antes de caer en la tentación. ¡Mirá el catálogo y llevatelos!"
+    />
 
     <title>Mi nueva web</title>
     <link rel="icon" type="image/png" href="imagenes/iconos/corazon.png" />
@@ -27,6 +31,13 @@
 all.min.css"
     />
 
+    <link
+      href="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css
+"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
@@ -42,26 +53,37 @@ all.min.css"
       </h1>
       <nav>
         <ul class="nav-header">
-          <li><a href="./paginas/productos.html">Productos</a></li>
-          <li><a href="./paginas/carrito.html">Carrito</a></li>
+          <li><a href="./paginas/productos.html">Catálogo</a></li>
+          <li>
+            <a href="./paginas/carrito.html"
+              ><img
+                src="./imagenes/iconos/carrito.png"
+                alt="icono de instagram"
+                class="icono"
+              /><span id="contador-carrito"></span> Carrito</a
+            >
+          </li>
           <li><a href="./paginas/contacto.html">Contacto</a></li>
         </ul>
       </nav>
     </header>
-    <main class="main-index">
+    <main id="main-index" class="main-index">
       <p class="parrafo-index">
         Como no puedo comer más carbohidratos porque mi entrenadora y mi
         nutricionista me lo prohibieron, te vendo lo que tengo en la alacena
         para no tentarme. ¡Aprovechá estos precios antes de que vuelen!
       </p>
       <a href="./paginas/productos.html"
-        ><h2 class="h2-index">Ir a Productos</h2></a
+        ><h2 class="h2-index">Ir a Catálogo</h2></a
       >
     </main>
     <footer>
-      <i class="fa-regular fa-copyright"></i> Copyright 2026 - Todos los
-      derechos reservados
+      <i class="fa-regular fa-copyright"></i>Copyright 2026 - Todos los derechos
+      reservados
     </footer>
-    //<script src="./js/main.js" type="module"></script>
+    <script src="./js/main.js" type="module"></script>
+    <script src="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js
+"></script>
   </body>
 </html>

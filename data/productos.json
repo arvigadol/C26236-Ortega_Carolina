@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "nombre": "Polenta Dia",
-    "descripcion": "Polenta",
+    "nombre": "Polenta Día",
+    "descripcion": "Harina de maíz",
     "precio": 500,
     "src": "imagenes/carrito/articulos/Polenta Dia.jpg",
     "alt": "Imagen de Polenta Dia"
@@ -10,23 +10,23 @@
   {
     "id": 2,
     "nombre": "Arroz Cañuelas",
-    "descripcion": "arroz",
-    "precio": 1000,
+    "descripcion": "Arroz blanco largo fino",
+    "precio": 1000, 
     "src": "imagenes/carrito/articulos/Arroz Cañuelas.jpg",
     "alt": "Imagen de Arroz Cañuelas"
   },
   {
     "id": 3,
     "nombre": "Bizcochitos Salados",
-    "descripcion": "galletitas",
+    "descripcion": "Galletitas marca Don Satur",
     "precio": 550,
     "src": "imagenes/carrito/articulos/Bizcochitos Don Satur salados.jpg",
     "alt": "Imagen de Bizcochitos Don Satur salados"
   },
   {
     "id": 4,
-    "nombre": "Bizcochitos Dulces 9 de oro",
-    "descripcion": "galletitas",
+    "nombre": "Bizcochitos Dulces",
+    "descripcion": "Galletitas marca 9 de oro",
     "precio": 700,
     "src": "imagenes/carrito/articulos/Bizcochitos 9 de oro dulces.jpg",
     "alt": "Imagen de Bizcochitos Dulces marca 9 de oro"
@@ -34,15 +34,15 @@
   {
     "id": 5,
     "nombre": "Fideos Arcor",
-    "descripcion": "fideos",
+    "descripcion": "Fideos tipo tallarín",
     "precio": 950,
     "src": "imagenes/carrito/articulos/Fideos Arcor.jpg",
     "alt": "Imagen de Fideos Arcor"
   },
   {
     "id": 6,
-    "nombre": "Pan Lactal Integral",
-    "descripcion": "pan",
+    "nombre": "Pan Lactal",
+    "descripcion": "Pan lactal integral",
     "precio": 3500,
     "src": "imagenes/carrito/articulos/Pan Lactal.jpg",
     "alt": "Imagen de Pan Lactal Integral"
@@ -50,7 +50,7 @@
   {
     "id": 7,
     "nombre": "Polenta Molinos Ala",
-    "descripcion": "polenta",
+    "descripcion": "Harina de maíz",
     "precio": 600,
     "src": "imagenes/carrito/articulos/Polenta Molinos Ala.jpg",
     "alt": "Imagen de Polenta Molinos Ala"

@@ -2,8 +2,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carrito</title>
-    <link rel="icon" type="image/png" href="../imagenes/iconos/carrito.png" />
+    <meta
+      name="description"
+      content="Explorá mi alacena de hidratos de carbono en liquidación por orden nutricional. Elegí tus favoritos, agregalos al carrito y salvalos de irse a la basura."
+    />
+
+    <title>Catálogo</title>
+    <link rel="icon" type="image/png" href="../imagenes/iconos/catalogo.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,6 +30,13 @@
 all.min.css"
     />
 
+    <link
+      href="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.min.css
+"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
@@ -38,16 +50,14 @@ all.min.css"
       <a href="../index.html"><h1>Productos Disponibles</h1></a>
       <nav>
         <ul class="nav-header">
-          <li><a href="../index.html">Productos</a></li>
+          <li><a href="../index.html">Catálogo</a></li>
           <li>
             <a href="./carrito.html"
               ><img
                 src="../imagenes/iconos/carrito.png"
                 alt="icono de instagram"
                 class="icono"
-              /><span id="contador-carrito"></span
-            >
-              Carrito</a
+              /><span id="contador-carrito"></span> Carrito</a
             >
           </li>
           <li><a href="./contacto.html">Contacto</a></li>
@@ -64,5 +74,8 @@ all.min.css"
       derechos reservados
     </footer>
     <script src=".././js/main.js" type="module"></script>
+    <script src="
+https://cdn.jsdelivr.net/npm/sweetalert2@11.26.25/dist/sweetalert2.all.min.js
+"></script>
   </body>
 </html>
